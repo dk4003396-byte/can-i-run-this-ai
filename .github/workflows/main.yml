@@ -1,0 +1,61 @@
+name: Nightly AI Model Auto-Updater & Free GitHub Pages Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch newly trending AI models from Hugging Face
+        run: node scripts/fetch_trending_hf.js
+
+      - name: Save newly discovered models back to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/models.json; then
+            git add data/models.json
+            git commit -m "chore(autopilot): add newly trending Hugging Face AI models"
+            git push
+          fi
+
+      - name: Build static SEO pages & sitemap
+        run: node scripts/build_site.js
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './dist'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
