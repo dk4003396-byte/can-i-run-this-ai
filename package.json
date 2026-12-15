@@ -1,0 +1,11 @@
+{
+  "name": "can-i-run-this-ai",
+  "version": "1.0.0",
+  "description": "Auto-updating Local AI Hardware & VRAM Checker with country-aware affiliate routing and nightly Hugging Face SEO builder",
+  "scripts": {
+    "update": "node scripts/fetch_trending_hf.js",
+    "build": "node scripts/build_site.js",
+    "autopilot": "node scripts/fetch_trending_hf.js && node scripts/build_site.js",
+    "preview": "node scripts/build_site.js && node scripts/preview_server.js"
+  }
+}

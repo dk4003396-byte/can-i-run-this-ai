@@ -1,0 +1,18 @@
+{
+  "siteName": "Can I Run This AI?",
+  "siteTagline": "Instant VRAM, RAM & Speed Checker for Local AI Models",
+  "siteUrl": "https://yourusername.github.io/can-i-run-this-ai",
+
+  "affiliates": {
+    "runpodRef": "YOUR_RUNPOD_ID",
+    "vastaiRef": "YOUR_VASTAI_ID",
+    "amazonTags": {
+      "US": "yourtag-20",
+      "UK": "yourtag-21",
+      "CA": "yourtag-20",
+      "DE": "yourtag-21",
+      "IN": "yourtag-21",
+      "AU": "yourtag-22"
+    }
+  }
+}
