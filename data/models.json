@@ -1,5 +1,35 @@
 [
   {
+    "id": "lfm3-1-7b",
+    "name": "LFM3 1.7B (1.7B)",
+    "creator": "LiquidAI",
+    "category": "Trending Open LLM",
+    "paramsB": 1.7,
+    "activeParamsB": 1.7,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download LiquidAI/LFM3-1.7B",
+    "hfRepo": "LiquidAI/LFM3-1.7B",
+    "summary": "Trending 1.7B open-weight model by LiquidAI. Needs ~2.3GB in 4-bit mode—runs well on 8GB+ GPUs and 16GB Macs.",
+    "trending": true,
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-obliterated",
+    "name": "DeepSeek V4.1 Flash 1214 Obliterated (763.2B)",
+    "creator": "0xSero",
+    "category": "Trending Open LLM",
+    "paramsB": 763.2,
+    "activeParamsB": 763.2,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download 0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+    "hfRepo": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+    "summary": "Heavyweight 763.2B frontier release by 0xSero needing ~474.4GB+ memory—best run on 48GB–80GB Cloud GPUs.",
+    "trending": true,
+    "updatedAt": "2026-12-17"
+  },
+  {
     "id": "selfforge-35b",
     "name": "SelfForge 35B (35B)",
     "creator": "joshuaswarren",
