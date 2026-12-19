@@ -1,5 +1,35 @@
 [
   {
+    "id": "nemotron-labs-cascade-3-30b-a3b",
+    "name": "Nemotron Labs Cascade 3 30B A3B (31.6B)",
+    "creator": "nvidia",
+    "category": "Trending MoE LLM",
+    "paramsB": 31.6,
+    "activeParamsB": 3,
+    "isMoE": true,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "hfRepo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "summary": "High-demand 31.6B MoE model from nvidia. Needs ~20.8GB memory—requires an RTX 3090/4090 (24GB), 32GB+ Mac, or instant Cloud GPU.",
+    "trending": true,
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "relic-y2k-20b-chat",
+    "name": "Relic Y2K 20B Chat (20.4B)",
+    "creator": "GeneralReasoning",
+    "category": "Trending Open LLM",
+    "paramsB": 20.4,
+    "activeParamsB": 20.4,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download GeneralReasoning/Relic-Y2K-20B-Chat",
+    "hfRepo": "GeneralReasoning/Relic-Y2K-20B-Chat",
+    "summary": "Trending 20.4B AI model by GeneralReasoning. Requires ~13.8GB VRAM in 4-bit mode—overflows 8GB laptops, ideal for 16GB GPUs or Cloud GPUs.",
+    "trending": true,
+    "updatedAt": "2026-12-19"
+  },
+  {
     "id": "smolswarm-9b",
     "name": "SmolSwarm 9B (9.4B)",
     "creator": "HuggingFaceSwarms",
