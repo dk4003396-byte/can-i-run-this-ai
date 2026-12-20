@@ -1,5 +1,35 @@
 [
   {
+    "id": "gemini-4-neon-seed2",
+    "name": "gemini 4 neon seed2 (5.4B)",
+    "creator": "PreTrainBench",
+    "category": "Trending Open LLM",
+    "paramsB": 5.4,
+    "activeParamsB": 5.4,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download PreTrainBench/gemini-4-neon-seed2",
+    "hfRepo": "PreTrainBench/gemini-4-neon-seed2",
+    "summary": "Trending 5.4B open-weight model by PreTrainBench. Needs ~4.5GB in 4-bit mode—runs well on 8GB+ GPUs and 16GB Macs.",
+    "trending": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "intellect-4",
+    "name": "INTELLECT 4 (284.3B)",
+    "creator": "PrimeIntellect",
+    "category": "Trending Open LLM",
+    "paramsB": 284.3,
+    "activeParamsB": 284.3,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download PrimeIntellect/INTELLECT-4",
+    "hfRepo": "PrimeIntellect/INTELLECT-4",
+    "summary": "Heavyweight 284.3B frontier release by PrimeIntellect needing ~177.5GB+ memory—best run on 48GB–80GB Cloud GPUs.",
+    "trending": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
     "id": "nemotron-labs-cascade-3-30b-a3b",
     "name": "Nemotron Labs Cascade 3 30B A3B (31.6B)",
     "creator": "nvidia",
