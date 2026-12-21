@@ -1,5 +1,20 @@
 [
   {
+    "id": "humanizer-v195b-nvfp4",
+    "name": "humanizer v195b nvfp4 (79.3B)",
+    "creator": "ecogpt",
+    "category": "Trending Open LLM",
+    "paramsB": 79.3,
+    "activeParamsB": 79.3,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download ecogpt/humanizer-v195b-nvfp4",
+    "hfRepo": "ecogpt/humanizer-v195b-nvfp4",
+    "summary": "Heavyweight 79.3B frontier release by ecogpt needing ~50.4GB+ memory—best run on 48GB–80GB Cloud GPUs.",
+    "trending": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
     "id": "gemini-4-neon-seed2",
     "name": "gemini 4 neon seed2 (5.4B)",
     "creator": "PreTrainBench",
