@@ -1,5 +1,35 @@
 [
   {
+    "id": "voltron-1-4-mini",
+    "name": "voltron 1.4 mini (2B)",
+    "creator": "Akahsizrr",
+    "category": "Trending Open LLM",
+    "paramsB": 2,
+    "activeParamsB": 2,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download Akahsizrr/voltron-1.4-mini",
+    "hfRepo": "Akahsizrr/voltron-1.4-mini",
+    "summary": "Trending 2B open-weight model by Akahsizrr. Needs ~2.4GB in 4-bit mode—runs well on 8GB+ GPUs and 16GB Macs.",
+    "trending": true,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "edama-petit-0-1-31b-a3b",
+    "name": "edama petit 0.1 31b a3b (31.2B)",
+    "creator": "third-intelligence",
+    "category": "Trending MoE LLM",
+    "paramsB": 31.2,
+    "activeParamsB": 3,
+    "isMoE": true,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download third-intelligence/edama-petit-0.1-31b-a3b",
+    "hfRepo": "third-intelligence/edama-petit-0.1-31b-a3b",
+    "summary": "High-demand 31.2B MoE model from third-intelligence. Needs ~20.5GB memory—requires an RTX 3090/4090 (24GB), 32GB+ Mac, or instant Cloud GPU.",
+    "trending": true,
+    "updatedAt": "2026-12-22"
+  },
+  {
     "id": "humanizer-v195b-nvfp4",
     "name": "humanizer v195b nvfp4 (79.3B)",
     "creator": "ecogpt",
