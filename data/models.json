@@ -1,5 +1,35 @@
 [
   {
+    "id": "lfm3-1-7b-dflash2",
+    "name": "LFM3 1.7B DFlash2 (1.7B)",
+    "creator": "LiquidAI",
+    "category": "Trending Open LLM",
+    "paramsB": 1.7,
+    "activeParamsB": 1.7,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download LiquidAI/LFM3-1.7B-DFlash2",
+    "hfRepo": "LiquidAI/LFM3-1.7B-DFlash2",
+    "summary": "Trending 1.7B open-weight model by LiquidAI. Needs ~2.3GB in 4-bit mode—runs well on 8GB+ GPUs and 16GB Macs.",
+    "trending": true,
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "id": "nvidia-nemotron-labs-dory2-0-4b-bf16",
+    "name": "NVIDIA Nemotron Labs Dory2.0 4B BF16 (4.1B)",
+    "creator": "nvidia",
+    "category": "Trending Open LLM",
+    "paramsB": 4.1,
+    "activeParamsB": 4.1,
+    "isMoE": false,
+    "modality": "llm",
+    "ollamaCmd": "huggingface-cli download nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "hfRepo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "summary": "Trending 4.1B open-weight model by nvidia. Needs ~3.7GB in 4-bit mode—runs well on 8GB+ GPUs and 16GB Macs.",
+    "trending": true,
+    "updatedAt": "2026-12-23"
+  },
+  {
     "id": "voltron-1-4-mini",
     "name": "voltron 1.4 mini (2B)",
     "creator": "Akahsizrr",
